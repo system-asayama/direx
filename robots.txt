@@ -1,0 +1,8 @@
+User-agent: Googlebot
+User-agent: bingbot
+Crawl-delay: 60
+Disallow: /admin
+Disallow: /member
+
+User-agent: *
+Disallow: /

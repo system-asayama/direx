@@ -1,0 +1,43 @@
+# attacking ip
+deny from 8.209.219.18
+deny from 148.178.16.14
+
+RewriteEngine On
+
+#ErrorDocument 503 /maintenance.html
+#RewriteCond %{REQUEST_URI} !=/maintenance.html
+#RewriteCond %{REMOTE_ADDR} !=127.0.0.1
+#RewriteRule ^.*$ - [R=503,L]
+
+RewriteCond %{HTTP_USER_AGENT} AhrefsBot [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} MJ12Bot [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} oBot [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} BLEXBot [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} MegaIndex [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} Linespider [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} nbot [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} Amazonbot [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} DotBot [NC]
+RewriteRule ^.* - [F]
+
+RewriteCond %{HTTP_HOST} ^www\.zero2\.bz
+RewriteCond %{SERVER_ADDR} !^127\.0\.0\.1
+RewriteRule (.*) https://zero2.bz/$1 [R=301,L]
+
+RewriteCond %{HTTPS} off
+RewriteCond %{SERVER_ADDR} !^127\.0\.0\.1
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule . index.php [L]
+
+SetEnvIf Server_Addr ^127\.0\.0\.1 YII_ENV=dev
+
+<If "%{HTTP_HOST} == 'test.zero2.bz'">
+    SetEnv YII_ENV "test"
+    AuthUserFile "/home/rankingcheck/zero2.bz/project/test/.htpasswd"
+    AuthName "Member Site"
+    AuthType BASIC
+    Require valid-user
+</If>

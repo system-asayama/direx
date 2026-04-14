@@ -1,0 +1,189 @@
+@charset "utf-8";
+
+/*-------------------------------------
+clearfixs
+-------------------------------------*/
+.clearfix:before,.clearfix:after { content: ""; display: table; }
+.clearfix:after { clear: both; }
+.clearfix { zoom: 1; }
+
+a{color: #011E54;}
+a:hover,a:active{color: #011E54;text-decoration: underline;}
+a:hover img{opacity: .8;}a:hover .rollover{opacity: 1;}
+a:hover img.hover{opacity: 1;}
+
+/* PDF
+**********************************/
+
+.pdf-detail .page{margin: auto;font-size: 14px;}
+.pdf-detail .header,
+.pdf-detail .page-body,
+.pdf-detail .footer{padding: 30px;}
+
+.pdf-detail .header{text-align: center;background: #f6f6f6;padding-bottom: 10px;padding-top: 10px;}
+.pdf-detail .page-body{}
+.pdf-detail .date{margin: 0;}
+.pdf-detail .thanks{font-size: 120%;text-align: center;}
+
+.list-single{border-top-width:3px;}
+.list-single-house{border-color: #e570b8;}
+.list-single-house-used{border-color: #6bbf4a;}
+.list-single-mansion{border-color: #1a91c3;}
+.list-single-land{border-color: #89603d;}
+.list-single-sale{border-color: #FF1800;border-width: 2px;}
+
+.list-single-house .labels .type,
+.list-single-house .title h1:after{background: #e570b8 !important;}
+.list-single-house-used .labels .type,
+.list-single-house-used .title h1:after{background: #6bbf4a !important;}
+.list-single-mansion .labels .type,
+.list-single-mansion .title h1:after{background: #1a91c3 !important;}
+.list-single-land .labels .type,
+.list-single-land .title h1:after{background: #89603d !important;}
+.list-single .labels .type{border: 0;}
+.list-single .labels .type .label-type{color: #fff !important;}
+
+.list-single .title{border-bottom: solid 2px;}
+.list-single-house .title,
+.list-single-house h3.detail-title,
+.list-single-house .data-price dt{border-color: #e570b8;}
+.list-single-house-used .title,
+.list-single-house-used h3.detail-title,
+.list-single-house-used .data-price dt{border-color: #6bbf4a;}
+.list-single-mansion .title,
+.list-single-mansion h3.detail-title,
+.list-single-mansion .data-price dt{border-color: #1a91c3;}
+.list-single-land .title,
+.list-single-land h3.detail-title,
+.list-single-land .data-price dt{border-color: #89603d;}
+
+
+.list-single .title{margin-bottom: 0;line-height: 1.6;text-align: left;}
+.list-single .title h1{font-size: 140%;padding-left: 30px;font-weight: bold;}
+
+
+.list-single .catch{margin-bottom: 8px;}
+.list-single .catch{background: #fcf4d6 !important;border-radius:5px;padding: 10px;font-size: 90%;font-weight: bold;}
+
+.list-single .tags ul{text-align: left;padding: 0;}
+.list-single .tags li{display: inline-block;border-radius:3px;font-size: 80%;padding: 3px 8px;margin-bottom: 3px;}
+.list-single .tags li.tag-traffic{background: rgba(240,130,0,.3) !important;}
+.list-single .tags li.tag-environment{background: rgba(120,197,37,.3) !important;}
+.list-single .tags li.tag-equipment{background: rgba(252,200,0,.3) !important;}
+
+.list-single .soldout{position: absolute;width: 100%;height: 100%;background: rgba(61,18,0,.6) !important;
+top: 0;left: 0;z-index: 12;text-align: center;padding: 60% 10px 10px;}
+.list-single .secret{position: absolute;width: 100%;height: 100%;background: rgba(255,255,255,.95) !important;
+top: 0;left: 0;z-index: 12;text-align: center;/*padding: 60% 10px 10px;*/padding: 10px;}
+.list-single .secret-inner{position: relative;top: 30%;}
+
+.list-single img{width: 100%;}
+.list-single .caption{font-size: 80%;display: block;}
+
+.list-single .thumb{position: relative;width: 40%;float: left;}
+.list-single .data{width: 58%;float: right;}
+
+.list-single .thumb .mainimg{margin-bottom: 3%;border: solid 1px #ddd;position: relative;width: 100%;border: solid 1px #ddd;transition:all .2s linear 0s}
+.list-single .thumb .pricedown{position: absolute;width: 80px;height: 80px;right: -10px;top: -10px;background: #fff;background-size:contain;text-align: center;display: block;color: #f00;line-height: 1;font-size: 100%;font-weight: bold;border: solid 2px #f00;}
+.list-single .thumb .pricedown-inner{position: relative;top: 23%;display: block;}
+.list-single .thumb .pricedown-inner .num{font-size: 150%;color: #f00;}
+.list-single .thumb .pricedown .date{font-size: 80%;}
+
+.list-single .thumb .preview{position: absolute;width: 60px;right: 0;top: -10px;}
+.list-single .thumb .pricedown + .preview{right: 70px;}
+
+.list-single .thumb .reform{position: absolute;width: 60px;right: 0;top: -10px;}
+.list-single .thumb .pricedown + .reform{right: 70px;}
+.list-single .thumb .preview + .reform{right: 60px;}
+.list-single .thumb .pricedown + .preview + .reform{right: 130px;}
+
+.list-single .thumb .data-layout ul{padding: 0;}
+.list-single .thumb .data-layout li{display: block;text-align: center;}
+.list-single .thumb .data-layout li img{max-width: 90%;}
+
+
+.list-single .cashback{text-align: center;background: #f00 !important;opacity: .9;color: #fff !important;margin-top: -10px;overflow: hidden;font-weight: bold;}
+.list-single .cashback img{width: 46%;float: left;display: block;}
+.list-single .cashback .price{display: block;background: #f00 !important;color: #fff !important;padding: 5px;max-height:50px;padding: 10px;font-size: 130%;line-height: 1;width: 49%;float: right;margin-top: 0.3vw;}
+.list-single .cashback .num{font-size: 200%;line-height: .8;color: #ff0 !important;}
+
+.list-single .labels{margin: 0 0 10px;}
+.list-single .labels li{font-size: 90%;padding:2px 10px;border-radius:0 0 5px 5px;display: inline-block;border: solid 1px #a87561;border-top: 0;color: #3d1200;vertical-align: top;float: right;margin-left: 5px;}
+.list-single .labels .sale{font-size: 120%;background: rgba(255,0,0,.8);color: #fff;position: absolute;bottom: 10px;right: -120px;transform:rotate(-45deg);border-radius:0;width: 300px;text-align: center;float: none;line-height: 1;padding: 10px 0 8px;border-bottom: 0;z-index: 10;}
+
+.list-single .labels .fee{font-size: 120%;background: rgba(250,220,0,.8) !important;color: #3d1200 !important;position: absolute;top: 18px;left: -120px;transform:rotate(-45deg);border-radius:0;width: 300px;text-align: center;float: none;line-height: 1;padding: 10px 0 8px;border-bottom: 0;z-index: 10;}
+.list-single .labels .is-new{background: #f22e2e !important;border: 0;color: #fff !important;animation-duration:1.5s;}
+.list-single .labels .is-newbuild{background: #F08200 !important;color: #fff !important;border-color: #e27900;}
+
+
+.list-single h3.detail-title{font-size: 90%;line-height: 1;background: #3d1200 !important;color: #fff !important;padding: 5px 20px;display: inline-block;border-radius:5px 5px 0 0;margin-bottom: 0;}
+.list-single .data .data-single{margin-bottom: 10px;}
+.list-single .data .data-single i{margin-right: 3px;}
+
+.list-single .data dt,
+.list-single .data dd{display: block;vertical-align: middle;}
+.list-single .data dt{width: 30%;float: left;background: #3d1200  !important;color: #fff !important;border-radius:3px 3px 0 0;font-size: 90%;text-align: center;padding:5px;}
+.list-single .data dd{padding: 0 5px;/*width: 70%;*/text-align: center;}
+.list-single .data .data-price{font-size: 130%;border-bottom: solid 1px #3d1200;position: relative;font-weight: bold;margin-top: 20px;}
+.list-single .data .data-price dl,
+.list-single .data .data-price dt{margin-bottom: 0;}
+.list-single .data .data-price .num{color: #f00 !important;font-size: 180%;line-height: 1;}
+
+.list-single .data .data-price .after{}
+.list-single .data .data-price .before{font-size: 60%;text-decoration: line-through;}
+.list-single .data .data-price .before i{font-size: 140%;}
+.list-single .data .data-price .before .num{color: #3d1200;font-size: 150%;}
+
+.list-single .data .data-price .pricedown{border: solid 2px #f00;background: #f00 !important;color: #fff !important;margin-bottom: 10px;margin-top: 10px;text-align: center;}
+.list-single .data .data-price .pricedown .num{color: #ff0 !important;}
+.list-single .data .data-price .pricedown-inner .unit{color: #fff !important;display: inline-block;margin-left: -5px;font-weight: bold;}
+.list-single .data .data-price .pricedown-inner .off{color: #fff !important;font-size: 150%;margin-top: 0;font-family: Roboto,sans-serif;}
+
+.list-single .data .data-map .map-viewport{border: solid 1px #ddd;position: relative;overflow: hidden;height: 300px;}
+.list-single .data .data-map iframe{position: relative;top: -100px;border: 0;}
+
+.list-single .data-subimg{clear: both;}
+.list-single .data-subimg li{display: block;width: 25%;float: left;padding: 10px;}
+.list-single .data-subimg li:nth-child(4n+1){clear: both;}
+.list-single .data-subimg img{max-height:250px;margin-bottom: 10px;}
+.list-single .data-subimg caption{font-size: 5pt;}
+
+.list-single .data .data-address{font-size: 90%;color: #3d1200;margin-bottom: 3px;}
+.list-single .data .data-info table{margin: 0;font-size: 90%;}
+.list-single .data .data-info tr{border-bottom: solid 1px #f2f0ef;}
+.list-single .data .data-info th,
+.list-single .data .data-info td{font-size: 90%;color: #3d1200;padding: 2px;text-align: center;}
+.list-single .data .data-info th{background: #f2f0ef !important;}
+.list-single .data .data-info .tsubo{font-size: 90%;}
+
+.list-single .data .data-remarks{background: #f6f6f6 !important;padding: 20px;}
+
+.pdf-detail table{table-layout: fixed;width: 100%;border-collapse:collapse;}
+.pdf-detail table th,
+.pdf-detail table td{padding: 7px;vertical-align: middle;border: solid 1px #ddd;}
+.pdf-detail table th{background: #f6f6f6 !important;font-size: 80%;width: 20%;}
+.pdf-detail table th .come{display: block;font-size: 80%;}
+
+.pdf-detail .footer{text-align: right;color: #999;background: #f6f6f6 !important;padding-top: 10px;text-align: center;font-weight: bold;}
+
+
+*{-webkit-print-color-adjust: exact;print-color-adjust: exact;color-adjust: exact;}
+.pdf-detail .page{max-width: 95%;border: none;}
+.pdf-detail .header,
+.pdf-detail .page-body,
+.pdf-detail .footer{padding: 10px;}
+.pdf-detail table th,
+.pdf-detail table td{padding: 5px;}
+.pdf-detail table th .come{font-size: 5pt !important;}
+
+@media screen and (min-width:1001px){
+.pdf-detail .page{max-width: 1000px;}
+}
+@media screen and (max-width:1000px){
+.pdf-detail .page{min-width: 600px;}
+}
+
+@media print{
+.pdf-detail .page{font-size: 7pt;}
+}
+
